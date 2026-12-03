@@ -1,0 +1,29 @@
+# Every submission is checked before anyone reviews it: one pack, its author's own,
+# pictures and settings only. Read-only: nothing here can change the gallery.
+name: Check
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: .base
+          persist-credentials: false
+      - name: The pack's rules
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          LOGIN: ${{ github.event.pull_request.user.login }}
+          ASSOCIATION: ${{ github.event.pull_request.author_association }}
+        run: |
+          git -c core.quotePath=false diff --name-only "$BASE"...HEAD > "$RUNNER_TEMP/changed.txt"
+          python3 .base/tools/gallery.py check-pr "$RUNNER_TEMP/changed.txt" "$LOGIN" "$ASSOCIATION" .base

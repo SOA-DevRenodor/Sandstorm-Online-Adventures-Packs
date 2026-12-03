@@ -1,0 +1,25 @@
+# One submission at a time: a player's second open pull request is closed with a note.
+# It reads nothing from the pull request's own files (no checkout), so its write
+# permission never runs a submitter's code.
+name: One at a time
+on:
+  pull_request_target:
+    types: [opened, reopened]
+permissions:
+  pull-requests: write
+jobs:
+  limit:
+    if: ${{ !contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.pull_request.author_association) }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Close a second submission
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          LOGIN: ${{ github.event.pull_request.user.login }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          others=$(gh pr list --repo "$REPO" --author "$LOGIN" --state open --json number --jq "[.[] | select(.number != $NUMBER)] | length")
+          if [ "$others" -gt 0 ]; then
+            gh pr close "$NUMBER" --repo "$REPO" --comment "Only one pack can be submitted at a time. You already have a submission waiting for review: once it is approved or closed, you can submit this one again."
+          fi

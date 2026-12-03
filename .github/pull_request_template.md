@@ -1,0 +1,13 @@
+## My pack
+
+- **Kind:** <!-- UI, Nameplates, Con Circle, Target Line or Combat Text -->
+- **Name:**
+- **What it looks like / what it changes:**
+
+## Before you submit
+
+- [ ] I am submitting **one pack only**. (Only one submission per person can be open at a time; a second one is closed until the first is reviewed.)
+- [ ] My pack's files are all inside `packs/<kind>/<pack name>/`, with its `pack.json` and a `preview.png`.
+- [ ] Everything in it is my own work, or I have the right to share it.
+- [ ] It holds pictures and settings only (PNG, JSON, text, fonts).
+- [ ] I understand it is reviewed before it appears in the launcher, and may be declined.

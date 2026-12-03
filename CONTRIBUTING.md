@@ -1,0 +1,52 @@
+# Submitting a pack
+
+Thank you for making something for Sandstorm! Here is how a pack gets into the launcher.
+
+## The rules
+
+- **One pack at a time.** Each person can have one submission waiting for review. A second one is
+  closed automatically with a note; send it again once the first is approved or closed.
+- **One pack per submission.** A submission changes the files of a single pack folder only.
+- **Your own pack only.** A pack already in the gallery can only be updated by its author (the
+  `github` named in its `pack.json`). Making your own take on someone's pack? Give it a new name.
+- **Pictures and settings only:** `.png`, `.json`, `.txt`, `.md`, `.csv`, `.ttf`, `.otf`.
+  At most 4 MB a file, 16 MB a pack, 300 files.
+- Your own work, or work you have the right to share. Nothing taken from the game's discs.
+- Every pack is reviewed by a person and may be declined.
+
+## The folder
+
+```
+packs/<kind>/<pack name>/
+  pack.json        who made it and what it is
+  preview.png      the picture on its card (at most 1 MB; 256x256 or wider)
+  con-circle.json  the pack's own manifest: ui.json, nameplates.json, con-circle.json,
+                   target-line.json or combat-text.json
+  ...              its pictures
+```
+
+`<kind>` is one of `UI`, `Nameplates`, `Con Circle`, `Target Line`, `Combat Text`. A Con Circle
+pack's manifest says `"ground": true` for a ring on the ground; the launcher files it under
+**Ground Con Circle**.
+
+`pack.json`:
+
+```json
+{
+ "author": "Your name, as players will see it",
+ "github": "your-github-login",
+ "description": "One line about it (at most 200 characters).",
+ "version": 1
+}
+```
+
+Raise `version` when you send an update: players who have the pack see **Update** on its card.
+
+## Sending it
+
+1. Make your pack in the game's folders first and try it (the launcher's Settings page opens them).
+2. Fork this repository, add your folder under `packs/`, and open a pull request.
+3. Tick the boxes in the pull request's form. The **Check** runs on its own; fix anything it lists.
+4. A maintainer reviews it. Once approved and merged, it appears in the launcher within a few minutes.
+
+You can check your pack yourself first: `python3 tools/gallery.py check`.

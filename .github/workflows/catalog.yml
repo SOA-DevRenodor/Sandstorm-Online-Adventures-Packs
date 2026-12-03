@@ -1,0 +1,25 @@
+# After a pack is approved and merged: the catalog the launcher reads, made again.
+name: Catalog
+on:
+  push:
+    branches: [main]
+    paths: ["packs/**", "tools/gallery.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: catalog
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/gallery.py check
+      - run: python3 tools/gallery.py catalog > catalog.json
+      - name: Commit the catalog
+        run: |
+          if ! git diff --quiet catalog.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Catalog" catalog.json
+            git push
+          fi
