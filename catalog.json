@@ -8,7 +8,7 @@
    "github": "SOA-DevRenodor",
    "description": "Bright arcade-style numbers.",
    "version": 1,
-   "updated": 1796300573,
+   "updated": 1796302273,
    "preview": {
     "path": "preview.png",
     "sha256": "9ad4e349e21abacfe62940f46d3709a2f4d4b8940435fdae78e34c40243b9ad2"
@@ -33,7 +33,7 @@
    "github": "SOA-DevRenodor",
    "description": "Large, heavy numbers.",
    "version": 1,
-   "updated": 1796300573,
+   "updated": 1796302273,
    "preview": {
     "path": "preview.png",
     "sha256": "f4ebb3b265337556dd64693604d91eb113b4cbfc6f82553d277361f23af66e9e"
@@ -58,7 +58,7 @@
    "github": "SOA-DevRenodor",
    "description": "Numbers pop out of a comic-book bang: red hits, cream damage taken, green heals.",
    "version": 1,
-   "updated": 1796300573,
+   "updated": 1796302273,
    "preview": {
     "path": "preview.png",
     "sha256": "58586230a9e5c8c192b5e12bf1ff8e236277965e0c1170a4a92723642594b69f"
@@ -88,7 +88,7 @@
    "github": "SOA-DevRenodor",
    "description": "Gold-trimmed numbers.",
    "version": 1,
-   "updated": 1796300573,
+   "updated": 1796302273,
    "preview": {
     "path": "preview.png",
     "sha256": "4f24d725031786f74aa0eb0adda46ee9034f7f7e6ee69abe1d24a7b2c0e7c376"
@@ -113,7 +113,7 @@
    "github": "SOA-DevRenodor",
    "description": "A ground compass that grows more detailed with each harder con, its gold touched by the con colour.",
    "version": 1,
-   "updated": 1796300573,
+   "updated": 1796302273,
    "preview": {
     "path": "preview.png",
     "sha256": "40cc4cd269a83abbc1349e6e2692cff17011094acbcc94ba5e56eaef1b65e9fa"
@@ -199,7 +199,7 @@
    "github": "SOA-DevRenodor",
    "description": "An arc with sparks that adds flowing compasses, runes and wind with each harder con.",
    "version": 1,
-   "updated": 1796300573,
+   "updated": 1796302273,
    "preview": {
     "path": "preview.png",
     "sha256": "b3efc13a15f6fb8f9b6ad1635837d057278b65e3841fcd29b51ba140ff406e9f"
