@@ -47,6 +47,6 @@ Raise `version` when you send an update: players who have the pack see **Update*
 1. Make your pack in the game's folders first and try it (the launcher's Settings page opens them).
 2. Fork this repository, add your folder under `packs/`, and open a pull request.
 3. Tick the boxes in the pull request's form. The **Check** runs on its own; fix anything it lists.
-4. A maintainer reviews it. Once approved and merged, it appears in the launcher within a few minutes.
+4. A maintainer reviews it. Once approved and merged, the catalog is rebuilt and it appears in the launcher within a few minutes.
 
 You can check your pack yourself first: `python3 tools/gallery.py check`.

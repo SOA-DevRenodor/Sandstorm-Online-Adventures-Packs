@@ -4,7 +4,7 @@
   gallery.py check                      every pack in packs/ follows the rules
   gallery.py check-pr <changed> <login> <association> <base-dir>
                                         a submission changes one pack only, its own
-  gallery.py catalog > catalog.json     what the launcher reads
+  gallery.py catalog > catalog.json     what the launcher reads (CI keeps it on the catalog branch)
 
 A pack is pictures and settings only: PNG, JSON, text and fonts, nothing that runs.
 """

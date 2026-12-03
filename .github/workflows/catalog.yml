@@ -1,4 +1,5 @@
-# After a pack is approved and merged: the catalog the launcher reads, made again.
+# After a pack is approved and merged: the catalog the launcher reads, made again and kept
+# on its own branch (`catalog`), so main can require a review for every change.
 name: Catalog
 on:
   push:
@@ -13,13 +14,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - run: python3 tools/gallery.py check
-      - run: python3 tools/gallery.py catalog > catalog.json
-      - name: Commit the catalog
+      - run: python3 tools/gallery.py catalog > "$RUNNER_TEMP/catalog.json"
+      - name: Put it on the catalog branch
         run: |
-          if ! git diff --quiet catalog.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Catalog" catalog.json
-            git push
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git rev-parse -q --verify origin/catalog >/dev/null; then
+            git checkout -B catalog origin/catalog
+          else
+            git checkout --orphan catalog
+            git rm -rfq .
+          fi
+          cp "$RUNNER_TEMP/catalog.json" catalog.json
+          git add catalog.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Catalog of ${GITHUB_SHA::7}"
+            git push origin catalog
           fi
