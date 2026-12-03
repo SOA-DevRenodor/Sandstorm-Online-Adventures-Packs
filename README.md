@@ -22,3 +22,5 @@ downloads against the gallery's catalog before installing it.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). In short: **one pack at a time**, sent as a pull request,
 and it appears once it is approved.
+
+<!-- test: makes the check run once -->
