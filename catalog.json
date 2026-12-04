@@ -111,83 +111,18 @@
    "name": "SOA - Tier Target Example",
    "author": "Sandstorm Online Adventures",
    "github": "SOA-DevRenodor",
-   "description": "A ground compass that grows more detailed with each harder con, its gold touched by the con colour.",
-   "version": 1,
-   "updated": 1796302273,
+   "description": "A sand-gold ring with con-coloured arcs: almost bare at green, adding a spiral, motes, sand mist and a sand funnel with each harder con until a full sandstorm at red.",
+   "version": 2,
+   "updated": 1796378837,
    "preview": {
     "path": "preview.png",
-    "sha256": "40cc4cd269a83abbc1349e6e2692cff17011094acbcc94ba5e56eaef1b65e9fa"
+    "sha256": "66d394265ca36743cc53f6836eb30e340b15cb4842e952d106278bf6f8220e7e"
    },
    "files": [
     {
-     "path": "arcs.png",
-     "size": 8226,
-     "sha256": "f177fd1fc40e18edc2a741e8f0c46f1bae201250ce70e01b8468a9ececb93d4f"
-    },
-    {
      "path": "con-circle.json",
-     "size": 5417,
-     "sha256": "f774ef34a76730808d707b945a856d90292e138e75802a8a016398a5cf3ec1cc"
-    },
-    {
-     "path": "core.png",
-     "size": 2520,
-     "sha256": "d2bca839e87e7e589a1328549040c8fcce123d423d4365498ddce729ce0ec7b5"
-    },
-    {
-     "path": "crest.png",
-     "size": 10229,
-     "sha256": "af53fe50af174772331f9b164a4c39eaea4665d2feb9313a237cc3e008606aec"
-    },
-    {
-     "path": "motes.png",
-     "size": 9450,
-     "sha256": "322b85bb86f973397f8b3064ea866e1d6755926d4b017061405f26401f0a3909"
-    },
-    {
-     "path": "nodes4.png",
-     "size": 7029,
-     "sha256": "23e287e45d42d8d05e10a2c8c2fb904bb76af5ec58d6e6897139658135adddd9"
-    },
-    {
-     "path": "nodes8.png",
-     "size": 11434,
-     "sha256": "76629ee0431b407847be7286576519cfd3c7fc6b7e72c66b9e860ecd37397955"
-    },
-    {
-     "path": "orbit.png",
-     "size": 18399,
-     "sha256": "c907d377d07f53f0a9d3ec6228e7b9a91de55e9a54b25e1adf9935a1ca00da8b"
-    },
-    {
-     "path": "ring.png",
-     "size": 13311,
-     "sha256": "b35ef47042fa80c60dfb63e89693f46ab229f86f284c968aabd4036ba4757fa1"
-    },
-    {
-     "path": "rings2.png",
-     "size": 22322,
-     "sha256": "41adb7bb115cc54b98305b7c60d2d67f91a7e6e47c0dbe771ab47c518708593b"
-    },
-    {
-     "path": "rose4.png",
-     "size": 7127,
-     "sha256": "e2f23c6453f6723925d52ea1f52775b0a751f7c133602b9260c819f531daade4"
-    },
-    {
-     "path": "rose8.png",
-     "size": 11036,
-     "sha256": "a8e93b3d0422582c822fdf1208058e198882daeaad11d83da524cf2c4a781628"
-    },
-    {
-     "path": "sigils.png",
-     "size": 18813,
-     "sha256": "d2638e5e68bd80b263aa0e2da8bff2db465cab2718ad22b3589f89c9d2472042"
-    },
-    {
-     "path": "winds.png",
-     "size": 13464,
-     "sha256": "7372e200cd325a70f2921ae4fe0c824c48d506361f9756360e7bf19cdd7a3c94"
+     "size": 5373,
+     "sha256": "ad3954370e97d1e64152f1baa8cc3cf1d90fd3e64b71a30fe53705ec7942d221"
     }
    ],
    "ground": true
@@ -223,43 +158,18 @@
    "name": "SOA - Tier Target Example",
    "author": "Sandstorm Online Adventures",
    "github": "SOA-DevRenodor",
-   "description": "An arc with sparks that adds flowing compasses, runes and wind with each harder con.",
-   "version": 1,
-   "updated": 1796302273,
+   "description": "A sand-gold line with a con-coloured wave: almost nothing at green, building with each harder con to a twisting sandstorm at red.",
+   "version": 2,
+   "updated": 1796378837,
    "preview": {
     "path": "preview.png",
-    "sha256": "b3efc13a15f6fb8f9b6ad1635837d057278b65e3841fcd29b51ba140ff406e9f"
+    "sha256": "e340b33d43f0b5e94f3589e1c6825df318193cbeb6294212d0a370413d7f11cc"
    },
    "files": [
     {
-     "path": "compass-big.png",
-     "size": 15542,
-     "sha256": "14f7bad7467b7500090e4e3be950d3cfed2d16848d2d2411c8ffc9d2dd9e3dcd"
-    },
-    {
-     "path": "compass.png",
-     "size": 2533,
-     "sha256": "231d1f77d1e34c733d4299f73a3d7bbcc4b0b326c210b979a9faea4d5191008b"
-    },
-    {
-     "path": "rune.png",
-     "size": 2351,
-     "sha256": "b144fe51028c9542fda702ee69156b3602ae40d812a3ecdbcea29fac2f4282b0"
-    },
-    {
-     "path": "spark.png",
-     "size": 1107,
-     "sha256": "9289f44c294c9b65af301091c3a411425f527a057377883db94163db90ddb0ac"
-    },
-    {
      "path": "target-line.json",
-     "size": 2388,
-     "sha256": "1bc808b9051b475df662f8bf9f572622f78a4c89afa39888a634ac8a8fa1b439"
-    },
-    {
-     "path": "wind.png",
-     "size": 5198,
-     "sha256": "edc86417595e83fc7ff6d01b1216bf02d864d1894522966fbe0498c7aa778169"
+     "size": 3227,
+     "sha256": "e7b7ef50963225522e4611243733f1c5b2929df3ae4ac983255e04cd9c80ecd0"
     }
    ]
   },
