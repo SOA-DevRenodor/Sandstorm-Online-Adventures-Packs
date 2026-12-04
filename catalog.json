@@ -199,10 +199,10 @@
    "github": "SOA-DevRenodor",
    "description": "SOAui nameplates: level, name and a health bar in con colours. Comes with the launcher.",
    "version": 1,
-   "updated": 1796343376,
+   "updated": 1796347038,
    "preview": {
     "path": "preview.png",
-    "sha256": "37a58ce10d854d797f41d58029837e1cc23c4440ce3284c8ca72c644ccf68379"
+    "sha256": "e4d90f123399af9a804333c3fba0501c9a71c8d2cbc216709282cd410d1181b5"
    },
    "files": [
     {
@@ -270,10 +270,10 @@
    "github": "SOA-DevRenodor",
    "description": "The Sandstorm Online Adventures interface: unit frames, bars, chat and every window, with its own settings in /soaui. Comes with the launcher.",
    "version": 1,
-   "updated": 1796343376,
+   "updated": 1796347038,
    "preview": {
     "path": "preview.png",
-    "sha256": "84207ec94b840acd319c58b66c4fa6485f290e9745c3ebc264edd19024c3e27f"
+    "sha256": "6bd98c77e1319b745095b23fed1780a2da89c9971e4a3dc18a9e6374edf42e28"
    },
    "files": [
     {
