@@ -15,7 +15,7 @@ import hashlib, json, os, struct, subprocess, sys, unicodedata
 ROOT = os.getcwd()
 PACKS = os.path.join(ROOT, "packs")
 KINDS = {"UI": "ui.json", "Nameplates": "nameplates.json", "Con Circle": "con-circle.json",
-         "Target Line": "target-line.json", "Combat Text": "combat-text.json"}
+         "Target Line": "target-line.json", "Combat Text": "combat-text.json", "AoE Circle": "aoe-circle.json"}
 KEPT = {".png", ".json", ".txt", ".md", ".csv", ".ttf", ".otf"}
 MOST_FILES = 300
 MOST_FILE = 4 * 1024 * 1024

@@ -21,13 +21,14 @@ packs/<kind>/<pack name>/
   pack.json        who made it and what it is
   preview.png      the picture on its card (at most 1 MB): see The card's picture
   con-circle.json  the pack's own manifest: ui.json, nameplates.json, con-circle.json,
-                   target-line.json or combat-text.json
+                   target-line.json, combat-text.json or aoe-circle.json
   ...              its pictures
 ```
 
-`<kind>` is one of `UI`, `Nameplates`, `Con Circle`, `Target Line`, `Combat Text`. A Con Circle
-pack's manifest says `"ground": true` for a ring on the ground; the launcher files it under
-**Ground Con Circle**.
+`<kind>` is one of `UI`, `Nameplates`, `Con Circle`, `Target Line`, `Combat Text`, `AoE Circle`. A
+Con Circle pack's manifest says `"ground": true` for a ring on the ground; the launcher files it
+under **Ground Con Circle**. AoE Circle packs show on the launcher's Con Circle page, under
+**AoE Con Circle**.
 
 `pack.json`:
 
@@ -50,7 +51,7 @@ Raise `version` when you send an update: players who have the pack see **Update*
 
 - **UI**: a screenshot of the game with your UI on screen (unit frames, bars, chat), not artwork or a mock-up.
 - **Nameplates**: a screenshot of your nameplate in the game, over a creature or player.
-- **Con Circle, Target Line, Combat Text**: a screenshot in the game, or a clear picture of the design.
+- **Con Circle, Target Line, Combat Text, AoE Circle**: a screenshot in the game, or a clear picture of the design.
 
 A UI or Nameplates pack without a real screenshot is sent back for one.
 

@@ -10,6 +10,7 @@ The community pack gallery for **EQOA: Sandstorm**. Every pack here shows up on 
 | **Con Circle** | The ring under your target, by con, floating or on the ground. |
 | **Target Line** | A line from you to what you target. |
 | **Combat Text** | How damage and healing numbers look. |
+| **AoE Circle** | The circle on the ground under a spell's area (on the Con Circle page). |
 
 ## Safe by design
 
