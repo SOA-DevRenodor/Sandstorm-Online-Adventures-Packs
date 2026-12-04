@@ -36,12 +36,19 @@ under **Ground Con Circle**. AoE Circle packs show on the launcher's Con Circle 
 {
  "author": "Your name, as players will see it",
  "github": "your-github-login",
+ "discord": "your.discord.name",
+ "thread": "https://discord.com/channels/1251536624467050628/<your thread>",
  "description": "One line about it (at most 200 characters).",
  "version": 1
 }
 ```
 
 `github` must be the GitHub account that opens the pull request: the Check refuses any other.
+
+Every field is needed. Before you submit, make a thread for your pack on the official Discord, with
+pictures or a video and notes about it, and put its link in `thread` (right-click the thread, **Copy
+Link**). The Check takes only a thread on the official Discord. Players open it from the pack's card
+in the launcher (its **Discord** button), and `discord` is how the reviewers reach you.
 
 Raise `version` when you send an update: players who have the pack see **Update** on its card.
 

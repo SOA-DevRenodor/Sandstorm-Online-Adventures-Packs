@@ -1,1 +1,329 @@
-{"style":"custom","version":1,"ground":true,"color_mode":"con","layers":[{"type":"image","file":"core.png","radius":1.45,"spin":0,"height":0.0,"alpha":0.7,"color_mode":"con","glow":{"enabled":false},"blend":"add","pulse":0.4},{"type":"image","file":"ring.png","radius":1.45,"spin":6,"height":0.002,"alpha":0.95,"color_mode":"con","glow":{"enabled":false},"blend":"add","pulse":0.25},{"type":"image","file":"rings2.png","radius":1.45,"spin":-8,"height":0.003,"alpha":0.85,"color_mode":"con","glow":{"enabled":false},"blend":"add","visible":false,"per_con":{"white":{"visible":true},"yellow":{"visible":true},"red":{"visible":true}}},{"type":"image","file":"arcs.png","radius":1.45,"spin":-22,"height":0.004,"alpha":0.9,"color_mode":"con","glow":{"enabled":false},"blend":"add","visible":false,"per_con":{"light_blue":{"visible":true},"blue":{"visible":true},"white":{"visible":true},"yellow":{"visible":true},"red":{"visible":true,"spin":-34}}},{"type":"image","file":"sigils.png","radius":1.45,"spin":10,"height":0.005,"alpha":0.85,"color_mode":"con","glow":{"enabled":false},"blend":"add","pulse":0.3,"visible":false,"per_con":{"white":{"visible":true},"yellow":{"visible":true},"red":{"visible":true}}},{"type":"image","file":"winds.png","radius":1.45,"spin":28,"height":0.006,"alpha":0.7,"color_mode":"con","glow":{"enabled":false},"blend":"add","visible":false,"per_con":{"white":{"visible":true},"yellow":{"visible":true},"red":{"visible":true,"spin":40}}},{"type":"image","file":"orbit.png","radius":1.45,"spin":-12,"height":0.007,"alpha":0.9,"color_mode":"con","glow":{"enabled":false},"blend":"add","visible":false,"per_con":{"yellow":{"visible":true},"red":{"visible":true}}},{"type":"image","file":"rose4.png","radius":1.45,"spin":6,"height":0.012,"alpha":1.0,"color_mode":"hybrid","con_tint_strength":0.2,"glow":{"intensity":0.5,"color_mode":"con"},"visible":false,"per_con":{"green":{"visible":true},"light_blue":{"visible":true}}},{"type":"image","file":"rose8.png","radius":1.45,"spin":6,"height":0.012,"alpha":1.0,"color_mode":"hybrid","con_tint_strength":0.2,"glow":{"intensity":0.5,"color_mode":"con"},"visible":false,"per_con":{"blue":{"visible":true},"white":{"visible":true},"yellow":{"visible":true},"red":{"visible":true}}},{"type":"image","file":"crest.png","radius":1.45,"spin":-6,"height":0.013,"alpha":1.0,"color_mode":"hybrid","con_tint_strength":0.2,"glow":{"intensity":0.5,"color_mode":"con"},"visible":false,"per_con":{"red":{"visible":true}}},{"type":"image","file":"nodes4.png","radius":1.45,"spin":6,"height":0.014,"alpha":1.0,"color_mode":"con","glow":{"enabled":false},"blend":"add","pulse":0.6,"visible":false,"per_con":{"green":{"visible":true},"light_blue":{"visible":true}}},{"type":"image","file":"nodes8.png","radius":1.45,"spin":6,"height":0.014,"alpha":1.0,"color_mode":"con","glow":{"enabled":false},"blend":"add","pulse":0.6,"visible":false,"per_con":{"blue":{"visible":true},"white":{"visible":true},"yellow":{"visible":true},"red":{"visible":true}}},{"type":"image","file":"motes.png","radius":1.5,"spin":14,"height":0.15,"alpha":0.6,"color_mode":"con","glow":{"enabled":false},"blend":"add","pulse":0.7,"visible":false,"per_con":{"light_blue":{"visible":true},"blue":{"visible":true},"white":{"visible":true},"yellow":{"visible":true},"red":{"visible":true}}},{"type":"image","file":"ring.png","radius":1.3,"spin":-10,"height":0.2,"alpha":0.5,"blend":"add","pulse":0.35,"color_mode":"con","glow":{"enabled":false},"visible":false,"per_con":{"white":{"visible":true},"yellow":{"visible":true},"red":{"visible":true}}},{"type":"image","file":"ring.png","radius":1.1,"spin":14,"height":0.4,"alpha":0.38,"blend":"add","pulse":0.35,"color_mode":"con","glow":{"enabled":false},"visible":false,"per_con":{"yellow":{"visible":true},"red":{"visible":true}}},{"type":"image","file":"rings2.png","radius":1.4,"spin":-18,"height":0.3,"alpha":0.32,"blend":"add","pulse":0.35,"color_mode":"con","glow":{"enabled":false},"visible":false,"per_con":{"red":{"visible":true}}}],"aura":{"type":"soft","intensity":0.3,"radius":1.5,"falloff":0.75},"mist":[{"type":"ground_fog","opacity":0.1,"density":0.5,"spread":1.1,"particle_count":10,"speed":0.25,"blend":"add"}],"per_con":{"light_blue":{"aura":{"intensity":0.35}},"blue":{"aura":{"intensity":0.4},"mist":[{"type":"ground_fog","opacity":0.14,"density":0.55,"spread":1.15,"particle_count":12,"speed":0.3,"blend":"add"}]},"white":{"aura":{"type":"layered","intensity":0.55,"radius":1.6,"falloff":0.7,"height":0.35},"mist":[{"type":"ground_fog","opacity":0.16,"density":0.6,"spread":1.2,"particle_count":14,"speed":0.3,"blend":"add"},{"type":"rising_wisps","opacity":0.18,"density":0.5,"spread":1.0,"height":0.6,"particle_count":12,"speed":0.5,"blend":"add"}]},"yellow":{"aura":{"type":"layered","intensity":0.68,"radius":1.7,"falloff":0.7,"height":0.5},"mist":[{"type":"ground_fog","opacity":0.2,"density":0.6,"spread":1.25,"particle_count":16,"speed":0.35,"blend":"add"},{"type":"rising_wisps","opacity":0.26,"density":0.6,"spread":1.05,"height":0.7,"particle_count":18,"speed":0.6,"blend":"add"}]},"red":{"aura":{"type":"layered","intensity":0.82,"radius":1.85,"falloff":0.7,"height":0.7},"mist":[{"type":"ground_fog","opacity":0.24,"density":0.65,"spread":1.3,"particle_count":20,"speed":0.4,"blend":"add"},{"type":"rising_wisps","opacity":0.32,"density":0.65,"spread":1.1,"height":0.8,"particle_count":24,"speed":0.7,"blend":"add"}]}}}
+{
+ "style": "custom",
+ "version": 1,
+ "ground": true,
+ "color_mode": "hybrid",
+ "color": "#D9A441",
+ "con_tint_strength": 0.35,
+ "layers": [
+  {
+   "type": "band",
+   "radius": 1.0,
+   "width": 0.01,
+   "alpha": 0.5,
+   "glow": 0.02,
+   "spin": 0,
+   "color_mode": "original",
+   "color": "#E2B866"
+  },
+  {
+   "type": "band",
+   "radius": 0.96,
+   "width": 0.018,
+   "start": 0,
+   "end": 120,
+   "repeat": 2,
+   "spin": 30,
+   "alpha": 0.7,
+   "glow": 0.03,
+   "color_mode": "con"
+  },
+  {
+   "type": "band",
+   "radius": 0.8,
+   "width": 0.015,
+   "start": 0,
+   "end": 100,
+   "repeat": 3,
+   "spin": -50,
+   "alpha": 0.7,
+   "glow": 0.04,
+   "color_mode": "original",
+   "color": "#E2B866",
+   "visible": false,
+   "per_con": {
+    "light_blue": {
+     "visible": true
+    },
+    "blue": {
+     "visible": true
+    },
+    "white": {
+     "visible": true
+    },
+    "yellow": {
+     "visible": true
+    },
+    "red": {
+     "visible": true
+    }
+   }
+  },
+  {
+   "type": "band",
+   "radius": 0.62,
+   "width": 0.014,
+   "start": 0,
+   "end": 80,
+   "repeat": 3,
+   "spin": 70,
+   "alpha": 0.7,
+   "glow": 0.04,
+   "color_mode": "con",
+   "visible": false,
+   "per_con": {
+    "blue": {
+     "visible": true
+    },
+    "white": {
+     "visible": true
+    },
+    "yellow": {
+     "visible": true
+    },
+    "red": {
+     "visible": true
+    }
+   }
+  },
+  {
+   "type": "band",
+   "radius": 1.14,
+   "width": 0.01,
+   "start": 0,
+   "end": 60,
+   "repeat": 4,
+   "spin": -24,
+   "alpha": 0.6,
+   "glow": 0.04,
+   "color_mode": "hybrid",
+   "visible": false,
+   "per_con": {
+    "white": {
+     "visible": true
+    },
+    "yellow": {
+     "visible": true
+    },
+    "red": {
+     "visible": true
+    }
+   }
+  },
+  {
+   "type": "spiral",
+   "count": 2,
+   "radius": 0.75,
+   "turns": 1.2,
+   "height": 0.35,
+   "width": 0.02,
+   "spin": 90,
+   "alpha": 0.55,
+   "color_mode": "con",
+   "visible": false,
+   "per_con": {
+    "white": {
+     "visible": true
+    },
+    "yellow": {
+     "visible": true,
+     "count": 3,
+     "height": 0.55,
+     "turns": 1.6,
+     "spin": 130,
+     "alpha": 0.65
+    },
+    "red": {
+     "visible": true,
+     "count": 4,
+     "height": 0.9,
+     "turns": 2.2,
+     "radius": 0.85,
+     "spin": 170,
+     "width": 0.025,
+     "alpha": 0.75,
+     "beads": 6
+    }
+   }
+  },
+  {
+   "type": "funnel",
+   "height": 1.1,
+   "bottom": 0.35,
+   "top": 1.15,
+   "twist": 0.6,
+   "spin": -140,
+   "stripes": 9,
+   "fade": 0.25,
+   "alpha": 0.28,
+   "color_mode": "original",
+   "color": "#C9A26B",
+   "visible": false,
+   "per_con": {
+    "red": {
+     "visible": true
+    }
+   }
+  },
+  {
+   "type": "motes",
+   "file": "@smoke",
+   "facing": "camera",
+   "count": 10,
+   "size": 0.16,
+   "rise": 0.5,
+   "life": 2.2,
+   "variation": 0.8,
+   "radius": 0.95,
+   "alpha": 0.35,
+   "blend": "alpha",
+   "color_mode": "original",
+   "color": "#C9A26B",
+   "visible": false,
+   "per_con": {
+    "yellow": {
+     "visible": true,
+     "count": 6,
+     "alpha": 0.25
+    },
+    "red": {
+     "visible": true,
+     "count": 18,
+     "size": 0.2,
+     "rise": 0.7
+    }
+   }
+  },
+  {
+   "type": "motes",
+   "file": "@ember",
+   "count": 8,
+   "size": 0.05,
+   "rise": 0.4,
+   "life": 1.6,
+   "variation": 0.5,
+   "radius": 0.9,
+   "alpha": 0.6,
+   "blend": "add",
+   "color_mode": "original",
+   "color": "#C9A26B",
+   "visible": false,
+   "per_con": {
+    "white": {
+     "visible": true
+    },
+    "yellow": {
+     "visible": true,
+     "count": 16
+    },
+    "red": {
+     "visible": true,
+     "count": 30,
+     "rise": 0.8
+    }
+   }
+  }
+ ],
+ "per_con": {
+  "blue": {
+   "mist": {
+    "type": "ground_fog",
+    "color_mode": "original",
+    "color": "#C9A26B",
+    "opacity": 0.12,
+    "density": 0.4,
+    "spread": 0.9,
+    "height": 0.1,
+    "speed": 0.3
+   }
+  },
+  "white": {
+   "mist": [
+    {
+     "type": "flowing_mist",
+     "color_mode": "original",
+     "color": "#C9A26B",
+     "opacity": 0.2,
+     "density": 0.5,
+     "spread": 1.0,
+     "height": 0.2,
+     "speed": 0.45
+    },
+    {
+     "type": "ground_fog",
+     "color_mode": "con",
+     "opacity": 0.12,
+     "density": 0.4,
+     "spread": 0.8,
+     "height": 0.1,
+     "speed": 0.3
+    }
+   ]
+  },
+  "yellow": {
+   "mist": [
+    {
+     "type": "flowing_mist",
+     "color_mode": "original",
+     "color": "#C9A26B",
+     "opacity": 0.3,
+     "density": 0.6,
+     "spread": 1.15,
+     "height": 0.3,
+     "speed": 0.6,
+     "turbulence": 0.45
+    },
+    {
+     "type": "ground_fog",
+     "color_mode": "con",
+     "opacity": 0.18,
+     "density": 0.5,
+     "spread": 0.9,
+     "height": 0.15,
+     "speed": 0.35
+    }
+   ]
+  },
+  "red": {
+   "mist": [
+    {
+     "type": "flowing_mist",
+     "color_mode": "original",
+     "color": "#C9A26B",
+     "opacity": 0.45,
+     "density": 0.85,
+     "spread": 1.4,
+     "height": 0.45,
+     "speed": 0.9,
+     "turbulence": 0.6
+    },
+    {
+     "type": "ethereal_smoke",
+     "color_mode": "original",
+     "color": "#C9A26B",
+     "opacity": 0.3,
+     "density": 0.6,
+     "spread": 1.1,
+     "height": 0.9,
+     "speed": 0.7,
+     "turbulence": 0.6
+    },
+    {
+     "type": "rising_wisps",
+     "color_mode": "con",
+     "opacity": 0.28,
+     "density": 0.6,
+     "spread": 0.9,
+     "height": 0.6,
+     "speed": 0.7
+    }
+   ],
+   "aura": {
+    "type": "pulse",
+    "color_mode": "con",
+    "intensity": 0.5,
+    "radius": 1.3
+   }
+  }
+ }
+}

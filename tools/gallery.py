@@ -8,7 +8,7 @@
 
 A pack is pictures and settings only: PNG, JSON, text and fonts, nothing that runs.
 """
-import hashlib, json, os, struct, subprocess, sys, unicodedata
+import hashlib, json, os, re, struct, subprocess, sys, unicodedata
 
 # run from the gallery's own folder (the check runs the main branch's copy of this script
 # over the submission's files)
@@ -26,6 +26,10 @@ MAINTAINERS = {"OWNER", "MEMBER", "COLLABORATOR"}
 
 
 OWNER = "SOA-DevRenodor"
+# every submitted pack has a thread on the official Discord (the owner's of 2026-12-04)
+DISCORD_SERVER = "1251536624467050628"
+THREAD = re.compile(r"^https://(www\.|ptb\.|canary\.)?discord\.com/channels/" + DISCORD_SERVER + r"/\d{17,20}(/\d{17,20})?/?$|^https://discordapp\.com/channels/" + DISCORD_SERVER + r"/\d{17,20}(/\d{17,20})?/?$")
+HANDLE = re.compile(r"^@?([a-z0-9_.]{2,32}|[^@#:]{2,32}#\d{4})$", re.I)
 
 
 def bad_name(part):
@@ -115,6 +119,16 @@ def check_pack(kind, name):
                     problems.append(f"{where}/pack.json: needs \"{key}\" ({kind_of.__name__})")
             if isinstance(info.get("description"), str) and len(info["description"]) > 200:
                 problems.append(f"{where}/pack.json: description over 200 characters")
+            for key in ("author", "github", "description"):
+                if isinstance(info.get(key), str) and not info[key].strip():
+                    problems.append(f"{where}/pack.json: \"{key}\" is empty")
+            # the gallery's own packs may go without; every other one needs both
+            own = str(info.get("github", "")).lower() == OWNER.lower()
+            if not (own and "discord" not in info) and not (isinstance(info.get("discord"), str) and HANDLE.match(info["discord"].strip())):
+                problems.append(f"{where}/pack.json: needs \"discord\", your Discord name")
+            if not (own and "thread" not in info) and not (isinstance(info.get("thread"), str) and THREAD.match(info["thread"])):
+                problems.append(f"{where}/pack.json: needs \"thread\", the link to its thread on the official Discord "
+                                f"(https://discord.com/channels/{DISCORD_SERVER}/...)")
         except Exception:
             pass
     return problems
@@ -207,6 +221,8 @@ def catalog():
                  "preview": {"path": "preview.png", "sha256": sha256(os.path.join(folder, "preview.png"))},
                  "files": sorted(files, key=lambda f: f["path"])}
         # the gallery's own packs listed first in their kind (the owner's, 2026-12-04: SOAui)
+        if isinstance(info.get("thread"), str) and THREAD.match(info["thread"]):
+            entry["thread"] = info["thread"]
         if info.get("pinned") is True and info["github"].lower() == OWNER.lower():
             entry["pinned"] = True
         if kind == "Con Circle":

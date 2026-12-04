@@ -1,1 +1,200 @@
-{"style":"custom","version":1,"type":"target_line","geometry":"arc","color_mode":"con","thickness":0.014,"arc_height":0.75,"max_arc_height":1.8,"segments":72,"alpha":0.95,"blend":"add","glow":{"intensity":1.6,"radius":0.35,"softness":0.7},"aura":{"type":"soft","intensity":0.35,"radius":1.0,"falloff":0.7},"animation":{"type":"flow","speed":1.0,"pulse":0.3},"layers":[{"type":"image","file":"wind.png","placement":"path","size":0.5,"alpha":0.6,"speed":0.8,"blend":"add","color_mode":"con","visible":false,"per_con":{"white":{"visible":true},"yellow":{"visible":true},"red":{"visible":true}}},{"type":"image","file":"compass.png","placement":"flow","size":0.24,"count":3,"speed":1.4,"direction":"player_to_target","spin":90,"variation":0.4,"color_mode":"hybrid","con_tint_strength":0.2,"glow":{"intensity":0.6,"color_mode":"con"},"visible":false,"per_con":{"blue":{"visible":true},"white":{"visible":true},"yellow":{"visible":true},"red":{"visible":true}}},{"type":"image","file":"rune.png","placement":"flow","size":0.2,"count":5,"speed":1.6,"direction":"player_to_target","spin":-40,"variation":0.6,"blend":"add","alpha":0.9,"color_mode":"con","visible":false,"per_con":{"white":{"visible":true},"yellow":{"visible":true,"count":7},"red":{"visible":true,"count":10}}},{"type":"image","file":"spark.png","placement":"flow","size":0.12,"count":6,"speed":2.4,"direction":"player_to_target","variation":0.8,"blend":"add","pulse":1.5,"color_mode":"con","per_con":{"light_blue":{"count":10},"blue":{"count":14},"white":{"count":18},"yellow":{"count":22},"red":{"count":28}}}],"per_con":{"blue":{"mist":{"type":"flowing_mist","opacity":0.16,"density":0.5,"spread":0.4,"particle_count":10,"speed":0.4,"blend":"add"}},"white":{"mist":{"type":"flowing_mist","opacity":0.2,"density":0.55,"spread":0.45,"particle_count":12,"speed":0.45,"blend":"add"}},"yellow":{"glow":{"intensity":2.0,"radius":0.4},"aura":{"intensity":0.45},"mist":{"type":"flowing_mist","opacity":0.24,"density":0.6,"spread":0.5,"particle_count":14,"speed":0.5,"blend":"add"}},"red":{"thickness":0.02,"glow":{"intensity":2.4,"radius":0.45},"aura":{"intensity":0.6},"mist":[{"type":"flowing_mist","opacity":0.3,"density":0.65,"spread":0.55,"particle_count":18,"speed":0.6,"blend":"add"},{"type":"rising_wisps","opacity":0.2,"density":0.5,"spread":0.4,"height":0.5,"particle_count":12,"speed":0.6,"blend":"add"}]}},"con_color":true}
+{
+ "style": "custom",
+ "version": 1,
+ "type": "target_line",
+ "geometry": "arc",
+ "arc_height": 0.3,
+ "max_arc_height": 0.8,
+ "segments": 72,
+ "color_mode": "original",
+ "color": "#E2B866",
+ "thickness": 0.007,
+ "alpha": 0.6,
+ "blend": "add",
+ "glow": {
+  "intensity": 0.5,
+  "radius": 0.25,
+  "softness": 0.75,
+  "color_mode": "original",
+  "color": "#E2B866"
+ },
+ "animation": {
+  "type": "flow",
+  "speed": 0.8,
+  "pulse": 0.2
+ },
+ "layers": [
+  {
+   "type": "wave",
+   "color_mode": "con",
+   "amplitude": 0.06,
+   "waves": 1,
+   "speed": 0.4,
+   "width": 0.06,
+   "taper": 0.6,
+   "alpha": 0.5,
+   "per_con": {
+    "light_blue": {
+     "amplitude": 0.1,
+     "width": 0.08,
+     "alpha": 0.6
+    },
+    "blue": {
+     "amplitude": 0.16,
+     "waves": 1.5,
+     "width": 0.12,
+     "alpha": 0.7
+    },
+    "white": {
+     "amplitude": 0.22,
+     "waves": 1.5,
+     "width": 0.16,
+     "alpha": 0.8
+    },
+    "yellow": {
+     "amplitude": 0.3,
+     "waves": 2,
+     "speed": 0.6,
+     "width": 0.2,
+     "alpha": 0.85
+    },
+    "red": {
+     "amplitude": 0.42,
+     "waves": 2.5,
+     "speed": 0.85,
+     "width": 0.28,
+     "alpha": 0.95
+    }
+   }
+  },
+  {
+   "type": "wave",
+   "color_mode": "original",
+   "color": "#E2B866",
+   "amplitude": 0.18,
+   "waves": 2.5,
+   "speed": -0.35,
+   "width": 0.06,
+   "taper": 0.4,
+   "alpha": 0.5,
+   "visible": false,
+   "per_con": {
+    "white": {
+     "visible": true
+    },
+    "yellow": {
+     "visible": true,
+     "amplitude": 0.24
+    },
+    "red": {
+     "visible": true,
+     "amplitude": 0.32,
+     "waves": 3,
+     "alpha": 0.65
+    }
+   }
+  },
+  {
+   "type": "sparkle",
+   "file": "@star",
+   "count": 5,
+   "size": 0.09,
+   "life": 1.2,
+   "variation": 0.6,
+   "alpha": 0.7,
+   "blend": "add",
+   "color_mode": "original",
+   "color": "#E2B866",
+   "visible": false,
+   "per_con": {
+    "blue": {
+     "visible": true
+    },
+    "white": {
+     "visible": true,
+     "count": 9
+    },
+    "yellow": {
+     "visible": true,
+     "count": 14
+    },
+    "red": {
+     "visible": true,
+     "count": 22
+    }
+   }
+  },
+  {
+   "type": "particles",
+   "file": "@smoke",
+   "count": 8,
+   "size": 0.35,
+   "speed": 0.7,
+   "variation": 0.7,
+   "alpha": 0.3,
+   "blend": "alpha",
+   "color_mode": "original",
+   "color": "#C9A26B",
+   "visible": false,
+   "per_con": {
+    "yellow": {
+     "visible": true
+    },
+    "red": {
+     "visible": true,
+     "count": 16,
+     "alpha": 0.4
+    }
+   }
+  }
+ ],
+ "per_con": {
+  "blue": {
+   "glow": {
+    "intensity": 0.8
+   }
+  },
+  "white": {
+   "glow": {
+    "intensity": 1.0
+   },
+   "thickness": 0.008
+  },
+  "yellow": {
+   "glow": {
+    "intensity": 1.3
+   },
+   "thickness": 0.009
+  },
+  "red": {
+   "glow": {
+    "intensity": 1.7,
+    "radius": 0.35
+   },
+   "thickness": 0.011,
+   "mist": [
+    {
+     "type": "flowing_mist",
+     "color_mode": "original",
+     "color": "#C9A26B",
+     "opacity": 0.3,
+     "density": 0.6,
+     "spread": 0.5,
+     "particle_count": 16,
+     "speed": 0.7
+    },
+    {
+     "type": "rising_wisps",
+     "color_mode": "con",
+     "opacity": 0.2,
+     "density": 0.5,
+     "spread": 0.4,
+     "height": 0.5,
+     "particle_count": 12,
+     "speed": 0.6,
+     "blend": "add"
+    }
+   ]
+  }
+ }
+}
