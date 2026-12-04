@@ -8,6 +8,7 @@
 
 - [ ] I am submitting **one pack only**. (Only one submission per person can be open at a time; a second one is closed until the first is reviewed.)
 - [ ] My pack's files are all inside `packs/<kind>/<pack name>/`, with its `pack.json` and a `preview.png`.
+- [ ] For a UI or Nameplates pack, `preview.png` is a screenshot of it in the game.
 - [ ] Everything in it is my own work, or I have the right to share it.
 - [ ] It holds pictures and settings only (PNG, JSON, text, fonts).
 - [ ] I understand it is reviewed before it appears in the launcher, and may be declined.

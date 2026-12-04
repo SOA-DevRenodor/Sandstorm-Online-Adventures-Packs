@@ -19,7 +19,7 @@ Thank you for making something for Sandstorm! Here is how a pack gets into the l
 ```
 packs/<kind>/<pack name>/
   pack.json        who made it and what it is
-  preview.png      the picture on its card (at most 1 MB; 256x256 or wider)
+  preview.png      the picture on its card (at most 1 MB): see The card's picture
   con-circle.json  the pack's own manifest: ui.json, nameplates.json, con-circle.json,
                    target-line.json or combat-text.json
   ...              its pictures
@@ -43,6 +43,16 @@ pack's manifest says `"ground": true` for a ring on the ground; the launcher fil
 `github` must be the GitHub account that opens the pull request: the Check refuses any other.
 
 Raise `version` when you send an update: players who have the pack see **Update** on its card.
+
+## The card's picture
+
+`preview.png` shows the pack as players will see it:
+
+- **UI**: a screenshot of the game with your UI on screen (unit frames, bars, chat), not artwork or a mock-up.
+- **Nameplates**: a screenshot of your nameplate in the game, over a creature or player.
+- **Con Circle, Target Line, Combat Text**: a screenshot in the game, or a clear picture of the design.
+
+A UI or Nameplates pack without a real screenshot is sent back for one.
 
 ## Sending it
 
