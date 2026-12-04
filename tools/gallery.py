@@ -25,6 +25,9 @@ MOST_NAME = 48
 MAINTAINERS = {"OWNER", "MEMBER", "COLLABORATOR"}
 
 
+OWNER = "SOA-DevRenodor"
+
+
 def bad_name(part):
     """Why a file or folder name may not be used, or None."""
     if not part or len(part) > MOST_NAME * 2:
@@ -151,6 +154,14 @@ def check_pr(changed_file, login, association, base_dir):
         return [f"Only one pack can be submitted at a time; this changes {len(packs)}: "
                 + ", ".join(f"{k}/{n}" for k, n in sorted(packs))]
     kind, name = packs.pop()
+    try:
+        info = json.load(open(os.path.join(PACKS, kind, name, "pack.json"), encoding="utf-8"))
+    except Exception:
+        info = {}
+    if info and str(info.get("github", "")).lower() != login.lower():
+        return [f"packs/{kind}/{name}/pack.json: \"github\" must be your own GitHub name, {login}"]
+    if info.get("pinned"):
+        return [f"packs/{kind}/{name}/pack.json: \"pinned\" is for the gallery's own packs"]
     before = os.path.join(base_dir, "packs", kind, name, "pack.json")
     if os.path.isfile(before):
         try:
@@ -195,6 +206,9 @@ def catalog():
                  "description": info["description"], "version": info["version"], "updated": updated(folder),
                  "preview": {"path": "preview.png", "sha256": sha256(os.path.join(folder, "preview.png"))},
                  "files": sorted(files, key=lambda f: f["path"])}
+        # the gallery's own packs listed first in their kind (the owner's, 2026-12-04: SOAui)
+        if info.get("pinned") is True and info["github"].lower() == OWNER.lower():
+            entry["pinned"] = True
         if kind == "Con Circle":
             manifest = json.load(open(os.path.join(folder, KINDS[kind]), encoding="utf-8"))
             entry["ground"] = manifest.get("ground") is True

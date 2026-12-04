@@ -40,6 +40,8 @@ pack's manifest says `"ground": true` for a ring on the ground; the launcher fil
 }
 ```
 
+`github` must be the GitHub account that opens the pull request: the Check refuses any other.
+
 Raise `version` when you send an update: players who have the pack see **Update** on its card.
 
 ## Sending it

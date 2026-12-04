@@ -1,0 +1,7 @@
+{
+  "author": "Sandstorm Online Adventures",
+  "github": "SOA-DevRenodor",
+  "description": "The Sandstorm Online Adventures interface: unit frames, bars, chat and every window, with its own settings in /soaui. Comes with the launcher.",
+  "version": 1,
+  "pinned": true
+}
