@@ -193,6 +193,32 @@
    "ground": true
   },
   {
+   "kind": "Nameplates",
+   "name": "SOAui",
+   "author": "Sandstorm Online Adventures",
+   "github": "SOA-DevRenodor",
+   "description": "SOAui nameplates: level, name and a health bar in con colours. Comes with the launcher.",
+   "version": 1,
+   "updated": 1796343376,
+   "preview": {
+    "path": "preview.png",
+    "sha256": "37a58ce10d854d797f41d58029837e1cc23c4440ce3284c8ca72c644ccf68379"
+   },
+   "files": [
+    {
+     "path": "nameplates.json",
+     "size": 556,
+     "sha256": "30698b95489d76150b0e86d81f622ac0308da128b02306249321e0cf616061b5"
+    },
+    {
+     "path": "plate.png",
+     "size": 405,
+     "sha256": "1892047f2bf114d39a3a7483de6a05c939bbc758b820870976ebdf27fd7ccdb9"
+    }
+   ],
+   "pinned": true
+  },
+  {
    "kind": "Target Line",
    "name": "SOA - Tier Target Example",
    "author": "Sandstorm Online Adventures",
@@ -236,6 +262,27 @@
      "sha256": "edc86417595e83fc7ff6d01b1216bf02d864d1894522966fbe0498c7aa778169"
     }
    ]
+  },
+  {
+   "kind": "UI",
+   "name": "SOAui",
+   "author": "Sandstorm Online Adventures",
+   "github": "SOA-DevRenodor",
+   "description": "The Sandstorm Online Adventures interface: unit frames, bars, chat and every window, with its own settings in /soaui. Comes with the launcher.",
+   "version": 1,
+   "updated": 1796343376,
+   "preview": {
+    "path": "preview.png",
+    "sha256": "84207ec94b840acd319c58b66c4fa6485f290e9745c3ebc264edd19024c3e27f"
+   },
+   "files": [
+    {
+     "path": "ui.json",
+     "size": 7714,
+     "sha256": "eb1a438f044f96058a883a026200cf35ef0e9993a4736038a8db2021e88ef8bb"
+    }
+   ],
+   "pinned": true
   }
  ]
 }
